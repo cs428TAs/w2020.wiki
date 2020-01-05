@@ -18,8 +18,9 @@ After the deadline for proposals are in, students will put their names on lists 
 ## Links to Proposed Projects
 
 
-	Project		# of interested individuals
-1	Joseph's Proposal Example	1
+*#* | Project                                                 | # of individuals on team
+----|---------------------------------------------------------|----------------------------
+1   | Frasgird: Defying the Endtimes (game) | 0
 
 ### Notes
 
