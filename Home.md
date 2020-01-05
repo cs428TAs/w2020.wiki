@@ -2,10 +2,10 @@ Welcome to the CS 428 Winter 2020 wiki!
 
 # CS 428 Winter 2020 Wiki
 
-This wiki hosts our Kickstarters. Below will go the links to each project's Github page.
+This wiki hosts your group projects. 
 
 # Proposed Projects
-##Instructions
+## Instructions
 
 Create a new page by clicking on the New Page button up and to the right.
 Set the title of your new page to your project name, and entered on the main body more detail.
