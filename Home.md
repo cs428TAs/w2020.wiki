@@ -24,9 +24,11 @@ After the deadline for proposals are in, students will put their names on lists 
 
 ### Notes
 
-Add two brackets if the page name is the same as the entry, such as: Name of Page. Or, enclose the text in single brackets and the address in parentheses, such as: A Random Github Page.
+Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page] (https://gitub.com/somepage).
 
-## Deliverable Templates
+# Deliverable Templates
+
+Below are templates that you can or need to use for your group projects
 
 Gantt Chart templates:
 * [Gantt01 (Excel)](http://cs428.cs.byu.edu/templates/Gantt01.xlsx)
