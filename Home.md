@@ -2,12 +2,11 @@ Welcome to the CS 428 Winter 2020 wiki!
 
 # CS 428 Winter 2020 Wiki
 
-## Introduction
-
 This wiki hosts our Kickstarters. Below will go the links to each project's Github page.
 
-Proposed Projects
-Instructions
+# Proposed Projects
+##Instructions
+
 Create a new page by clicking on the New Page button up and to the right.
 Set the title of your new page to your project name, and entered on the main body more detail.
 Click the 'Save Page' button at the bottom of your new page.
@@ -16,16 +15,15 @@ Add a new line at the bottom of the numbered list with your idea.1
 Link the entry mentioned in step 4 to the page created in steps 1-2.2
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
-Links to Proposed Projects
-https://github.com/cs428TAs/w2019/wiki/_new
+## Links to Proposed Projects
 
-#	Project	# of interested individuals
+
+	Project		# of interested individuals
 1	Joseph's Proposal Example	1
-Notes
 
-1 Please keep the example line at the bottom of the list, update its number.
+### Notes
 
-2 Add two brackets if the page name is the same as the entry, such as: Name of Page. Or, enclose the text in single brackets and the address in parentheses, such as: A Random Github Page.
+Add two brackets if the page name is the same as the entry, such as: Name of Page. Or, enclose the text in single brackets and the address in parentheses, such as: A Random Github Page.
 
 ## Deliverable Templates
 
