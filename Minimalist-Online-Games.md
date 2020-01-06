@@ -1,0 +1,1 @@
+A set of minimalist games playable in the browser similar to [A Dark Room](http://adarkroom.doublespeakgames.com/). Games have minimal graphics and require minimal action or attention from player, but are still engaging and fun.
