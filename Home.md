@@ -20,8 +20,9 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes]] (game) | 1
-2 | [[My cool project]] | 3
+1   | [[Frasgird: Defying the Endtimes]] (game)               | 1
+2   | [[My cool project]]                                     | 3
+3   | [[Minimalist Browser Games]]                            | 1
 
 ### Notes
 
