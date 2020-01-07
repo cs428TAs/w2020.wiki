@@ -1,0 +1,1 @@
+This would be a game for android that is text-based and player choice-driven. It would be similar to Bit-Life, but we could do whatever genre we wanted (Mystery, adventure, etc.). It would be pretty easy to implement to UI stuff, but the decision trees and random event generation is where the fun would come in. We could probably even put it on the app store and monetize it.
