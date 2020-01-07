@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird: Defying the Endtimes]] (game)               | 1
 2   | [[My cool project]]                                     | 3
 3   | [[Minimalist Browser Games]]                            | 1
-
+4   | [[Virtual Reality Workout Game]]                        | 1
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page] (https://gitub.com/somepage).
