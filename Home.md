@@ -28,6 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Interactive Fiction Game]]                            | 1
 7   | [[Text-Based, Choice-Driven Android Game]]              | 2
 8   | [[Deep Learning Meets Tinder]]                          | 2
+9   | [[Hive]]                                                | 1
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page] (https://gitub.com/somepage).
