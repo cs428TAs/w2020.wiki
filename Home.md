@@ -26,11 +26,11 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Virtual Reality Workout Game]]                        | 3
 5   | [[Android Quote Board Widget]]                          | 4
 6   | [[Interactive Fiction Game]]                            | 1
-7   | [[Text-Based, Choice-Driven Android Game]]              | 2
+7   | [[Text-Based, Choice-Driven Android Game]]              | 3
 8   | [[Deep Learning Meets Tinder]]                          | 2
 9   | [[Hive]]                                                | 4
 10  | [[College Course Planner]]                              | 3
-11 | [[Board Game Tool App]] | 1
+11  | [[Board Game Tool App]]                                 | 1
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page] (https://gitub.com/somepage).
