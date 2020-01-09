@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Board Game Tool App]]                                 | 1
 ### Notes
 
-Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page] (https://gitub.com/somepage).
+Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://gitub.com/somepage).
 
 # Deliverable Templates
 
