@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Text-Based, Choice-Driven Android Game]]              | 4
 8   | [[Deep Learning Meets Tinder]]                          | 6
 9   | [[Hive]]                                                | 4
-10  | [[College Course Planner]]                              | 5
+10  | [[College Course Planner]]                              | 6
 11  | [[Board Game Tool App]]                                 | 2
 12  | [[Team Storytelling]]                                   | 1
 13  | [[Name Valet]]                                          | 4
