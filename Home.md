@@ -33,6 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Board Game Tool App]]                                 | 2
 12  | [[Team Storytelling]]                                   | 1
 13  | [[Name Valet]]                                          | 2
+14 | [[Hot Dog Not Hot Dog]] | 1
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/somepage).
