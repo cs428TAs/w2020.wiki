@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Board Game Tool App]]                                 | 3
 12  | [[Team Storytelling]]                                   | 1
 13  | [[Name Valet]]                                          | 4
-14  | [[Hot Dog Not Hot Dog]]                                 | 1
+14  | [[Hot Dog Not Hot Dog]]                                 | 2
 15  | [[Federated YouTube]]                                   | 2
 16  | [[Distributed Signal]]                                  | 1
 17  | [[Source Code Management at Scale]]                     | 1
