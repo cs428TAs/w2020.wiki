@@ -5,7 +5,7 @@ I'm a fan of privacy and free speech.  I see the censorship on social media netw
 
 
 # The Idea
-Decentralized products and protocols of this nature exist for blogs (wordpress), messaging (email, Matrix, Signal (sorta)), etc., but not for video.  The reason?  Hosting costs.  The answer?  WebTorrents.  
+Decentralized (federated) products and protocols exist for blogs (wordpress), messaging (email, Matrix, Signal (sorta)), etc., but not for video.  The reason?  Hosting costs.  The answer?  WebTorrents.  
 Basically the idea is open-source software powering a federated network of websites similar to BitChute.com (which uses WebTorrents to reduce hosting costs, decentralize hosting, and allow easy downloading).
 Think of it as an email- or Matrix-like architecture for video, along with WebTorrent content hosting.
 
@@ -18,8 +18,8 @@ I think the fact that the project is too big makes it a good fit for the purpose
 ## Why you should join this project!
 There's a lot of fun to be had with a project like this:
 * Extend the idea, add features, debate what will and will not make such a product successful
-* Defining goals and ranking importance of features
-* Architectural design
+* Define goals and rank importance of features
+* Architectural design -- I expect this to be HIGHLY creative and fun!
 * Discussions of the ethics of the whole thing (a product like this would obviously be used by bad actors, pornographers, etc)
 * Scoping appropriately for a one-semester project
 
