@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Deep Learning Meets Tinder]]                          | 6
 9   | [[Hive]]                                                | 6
 10  | [[College Course Planner]]                              | 8
-11  | [[Board Game Tool App]]                                 | 6
+11  | [[Board Game Tool App]]                                 | 7
 12  | [[Team Storytelling]]                                   | 4
 13  | [[Name Valet]]                                          | 6
 14  | [[Hot Dog Not Hot Dog]]                                 | 4
