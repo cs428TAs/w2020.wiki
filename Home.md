@@ -22,15 +22,15 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------------|----------------------------
 1   | [[Frasgird: Defying the Endtimes]] (game)               | 3
 2   | [[My cool project]]                                     | 3
-3   | [[Minimalist Browser Games]]                            | 8
+3   | [[Minimalist Browser Games]]                            | 9
 4   | [[Virtual Reality Workout Game]]                        | 9
-5   | [[Android Quote Board Widget]]                          | 5
-6   | [[Interactive Fiction Game]]                            | 4
-7   | [[Text-Based, Choice-Driven Android Game]]              | 4
+5   | [[Android Quote Board Widget]]                          | 6
+6   | [[Interactive Fiction Game]]                            | 5
+7   | [[Text-Based, Choice-Driven Android Game]]              | 5
 8   | [[Deep Learning Meets Tinder]]                          | 6
 9   | [[Hive]]                                                | 5
-10  | [[College Course Planner]]                              | 6
-11  | [[Board Game Tool App]]                                 | 3
+10  | [[College Course Planner]]                              | 7
+11  | [[Board Game Tool App]]                                 | 4
 12  | [[Team Storytelling]]                                   | 3
 13  | [[Name Valet]]                                          | 5
 14  | [[Hot Dog Not Hot Dog]]                                 | 2
