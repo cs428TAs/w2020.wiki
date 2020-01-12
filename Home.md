@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------------|----------------------------
 1   | [[Frasgird: Defying the Endtimes]] (game)               | 3
 2   | [[My cool project]]                                     | 3
-3   | [[Minimalist Browser Games]]                            | 11
+3   | [[Minimalist Browser Games]]                            | 12
 4   | [[Virtual Reality Workout Game]]                        | 11
 5   | [[Android Quote Board Widget]]                          | 7
 6   | [[Interactive Fiction Game]]                            | 7
