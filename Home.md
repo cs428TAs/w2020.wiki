@@ -26,10 +26,10 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Virtual Reality Workout Game]]                        | 11
 5   | [[Android Quote Board Widget]]                          | 7
 6   | [[Interactive Fiction Game]]                            | 7
-7   | [[Text-Based, Choice-Driven Android Game]]              | 6
+7   | [[Text-Based, Choice-Driven Android Game]]              | 7
 8   | [[Deep Learning Meets Tinder]]                          | 6
 9   | [[Hive]]                                                | 6
-10  | [[College Course Planner]]                              | 8
+10  | [[College Course Planner]]                              | 9
 11  | [[Board Game Tool App]]                                 | 7
 12  | [[Team Storytelling]]                                   | 4
 13  | [[Name Valet]]                                          | 6
