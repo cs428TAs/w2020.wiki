@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Virtual Reality Workout Game]]                        | 12
 5   | [[Android Quote Board Widget]]                          | 8
 6   | [[Interactive Fiction Game]]                            | 7
-7   | [[Text-Based, Choice-Driven Android Game]]              | 7
+7   | [[Text-Based, Choice-Driven Android Game]]              | 9
 8   | [[Deep Learning Meets Tinder]]                          | 8
 9   | [[Hive]]                                                | 6
 10  | [[College Course Planner]]                              | 9
