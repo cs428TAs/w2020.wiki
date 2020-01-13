@@ -40,6 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Personal Secretary Application]]                      | 8
 19  | [[Data visualizations]]                                 | 1
 20  | [[Re:study]]                                            | 4
+21  | [[Mafia: Evolved]]                                      | 2
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/somepage).
