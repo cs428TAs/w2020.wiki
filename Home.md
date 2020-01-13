@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Distributed Signal]]                                  | 1
 17  | [[Source Code Management at Scale]]                     | 1
 18  | [[Personal Secretary Application]]                      | 8
-19  | [[Data visualizations]]                                 | 1
+19  | [[Data visualizations]]                                 | 2
 20  | [[Re:study]]                                            | 4
 21  | [[Mafia: Evolved]]                                      | 1
 22  | [[Betrayal at the House on the Hill]]                   | 6
