@@ -30,14 +30,14 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Deep Learning Meets Tinder]]                          | 7
 9   | [[Hive]]                                                | 6
 10  | [[College Course Planner]]                              | 9
-11  | [[Board Game Tool App]]                                 | 8
+11  | [[Board Game Tool App]]                                 | 9
 12  | [[Team Storytelling]]                                   | 4
 13  | [[Name Valet]]                                          | 6
 14  | [[Hot Dog Not Hot Dog]]                                 | 5
 15  | [[Federated YouTube]]                                   | 2
 16  | [[Distributed Signal]]                                  | 1
 17  | [[Source Code Management at Scale]]                     | 1
-18  | [[Personal Secretary Application]]                      | 3
+18  | [[Personal Secretary Application]]                      | 4
 ### Notes
 
 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/somepage).
