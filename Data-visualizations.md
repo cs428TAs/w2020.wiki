@@ -1,0 +1,3 @@
+The purpose of this project is to create an NPM package that any developer could later use to build data visualizations (think charts, graphs, etc.). We could build a mock app that does these visualizations for our project presentation. The idea is that it should easily plug into a web app that works with data to provide analytics.
+
+The cool thing about this project is that it could be very widely used. It will be an open-source project, so anyone could use it once we are done. This also is a great project that can be put on a resume. It is definitely a very "practical" project that is easy to show off.
