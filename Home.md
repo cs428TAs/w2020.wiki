@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 10  | [[College Course Planner]]                              | 9
 11  | [[Board Game Tool App]]                                 | 9
 12  | [[Team Storytelling]]                                   | 4
-13  | [[Name Valet]]                                          | 6
+13  | [[Name Valet]]                                          | 7
 14  | [[Hot Dog Not Hot Dog]]                                 | 5
 15  | [[Federated YouTube]]                                   | 2
 16  | [[Distributed Signal]]                                  | 1
