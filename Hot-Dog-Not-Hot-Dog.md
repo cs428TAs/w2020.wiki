@@ -7,4 +7,4 @@ Peeps
 * Chase Wheeler
 
 Org Chart:
-![](https://drive.google.com/open?id=1QtrZ5JNjhQ29ilZoM6f_j2Cm2yQbzc_A)
+![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/Basic%20Org%20Chart.pdf)
