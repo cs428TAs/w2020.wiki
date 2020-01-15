@@ -5,3 +5,6 @@ Peeps
 * Jeffrey DeGraw
 * Aaron Anthony
 * Chase Wheeler
+
+Org Chart:
+![](https://drive.google.com/open?id=1QtrZ5JNjhQ29ilZoM6f_j2Cm2yQbzc_A)
