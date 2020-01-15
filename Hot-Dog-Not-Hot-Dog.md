@@ -7,5 +7,4 @@ Peeps
 * Chase Wheeler
 
 Org Chart:
-<object data="https://github.com/nufsty2/HotDogOrNotDog/blob/master/Basic%20Org%20Chart.pdf" type="application/pdf" width="700px" height="700px">
-</object>
+![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/Basic%20Org%20Chart.svg)
