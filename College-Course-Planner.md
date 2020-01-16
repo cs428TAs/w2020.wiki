@@ -6,13 +6,17 @@ I'm proposing making a web app to let students do this. Ideally, it would link u
 
 Realistically, there is probably more here than we could complete in a semester, but it would be fun to at least get the skeleton working. This is an app that I definitely would have used in real life, and I think it would be cool to make something that I think is useful, and hopefully other students would think its useful as well.
 
-## Team Members
+## Proposed User Experience
+* Ability to choose a major
+  * Stretch goals: multiple majors and minors
+* Ability to add/remove semesters
+* Autofill courses into a 4-5 year schedule
 
+## Team Members
 * **Jacob Cho** - Project Manager/Quality Assurance
 * **Blaine Johnson** - Chief Architect/Backend Architect
-* **Tyler Willis** and **David Hafen** - Backend Developers
+* **Tyler Willis** - Backend Developer
+* **David Hafen** - Backend Developer
 * **Kailean O'Keefe** - Frontend Architect
-* **Jeremy Rees** and **Carson Hinckley** - Frontend Developers
-
-## Organization Chart
-[Team Org Chart]
+* **Jeremy Rees** - Frontend Developer
+* **Carson Hinckley** - Frontend Developer
