@@ -18,6 +18,7 @@ We are currently working through the exact features that we'd like to implement.
 * Configurable storage strategies
     * Offer multiple compression algorithms
     * Have a way of efficiently doing binary diffs (see http://www.daemonology.net/bsdiff/) and ascii diffs
+* Indexing based on file name
 * Automatic encryption of stored data, including references to other data
     * AES-256
 * Support for multiple users
