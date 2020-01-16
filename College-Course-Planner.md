@@ -9,7 +9,10 @@ Realistically, there is probably more here than we could complete in a semester,
 ## Team Members
 
 * **Jacob Cho** - Project Manager/Quality Assurance
-* **Blaine Johnson** - Chief Architect
+* **Blaine Johnson** - Chief Architect/Backend Architect
 * **Tyler Willis** and **David Hafen** - Backend Developers
 * **Kailean O'Keefe** - Frontend Architect
 * **Jeremy Rees** and **Carson Hinckley** - Frontend Developers
+
+## Organization Chart
+[Team Org Chart]
