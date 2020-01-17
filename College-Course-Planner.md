@@ -21,4 +21,4 @@ Realistically, there is probably more here than we could complete in a semester,
 * **Jeremy Rees** - Frontend Developer
 * **Carson Hinckley** - Frontend Developer
 
-[http://bilbobagginsisaboss.xyz/428/CS428OrgChart.png]
+![](http://bilbobagginsisaboss.xyz/428/CS428OrgChart.png)
