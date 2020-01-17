@@ -3,7 +3,7 @@ It takes more than one time studying to really learn something.  If you re-learn
 Each time, the flashcard is reinforced further, and after a few times and minimal effort it will be forever in your long-term memory
 
 Team Members:
-Brian McDaniel
-Paul Thorsen
-Justin Hendrickson
-Kevin Burch
+* Brian McDaniel
+* Paul Thorsen
+* Justin Hendrickson
+* Kevin Burch
