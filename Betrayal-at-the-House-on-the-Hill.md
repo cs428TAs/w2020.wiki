@@ -4,7 +4,7 @@ Our project is to make an app version of this game. We are planning on creating 
 
 Organization chart
 
-
+![Image from iOS](https://user-images.githubusercontent.com/32352497/72583063-19630a80-38a2-11ea-9ec6-016fb91782aa.jpg)
 
 ### Team Members
 * Ellie Van De Graaff
