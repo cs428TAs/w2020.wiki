@@ -3,7 +3,7 @@ Betrayal at the House on the Hill is a tile-based board game for 3-6 players tha
 Our project is to make an app version of this game. We are planning on creating the UI in Swift for iOS with the backend in Java. Our app will allow 3-6 players on their own phones to play together. 
 
 Organization chart
-![](https://ibb.co/tmtqFbw)
+![](https://imgur.com/Hq9YOL9)
 
 ### Team Members
 * Ellie Van De Graaff
