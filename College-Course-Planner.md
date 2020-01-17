@@ -20,3 +20,5 @@ Realistically, there is probably more here than we could complete in a semester,
 * **Kailean O'Keefe** - Frontend Architect
 * **Jeremy Rees** - Frontend Developer
 * **Carson Hinckley** - Frontend Developer
+
+[http://bilbobagginsisaboss.xyz/428/CS428OrgChart.png]
