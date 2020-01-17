@@ -1,6 +1,6 @@
-If you've ever played the board game Betrayal at the House on the Hill, we are planning on making an app version of the game.
+Betrayal at the House on the Hill is a tile-based board game for 3-6 players that allows players to build a haunted mansion as they explore through the rooms. The players all start as a cooperative team, working to move through and expand the haunted mansion. As they explore more rooms, various items and actions will be revealed to either help or hurt the party of players. After the players have discovered enough "omens" (cards that give items with special abilities to the player who draws the card), the haunt begins. Once the haunt begins, one player becomes the traitor with their own specific objective. The rest of the players are against the traitor with a separate objective. Whoever survives until the end of the haunt (by reaching their objective or otherwise) wins the game. 
 
-If you haven't played it, it's basically a game where the first half is cooperative as you explore a haunted house. At a certain point in the game, a traitor is revealed, and the game changes as some of the players are supposed to escape the house and win and the traitor is trying to keep them there.
+Our project is to make an app version of this game. We are planning on creating the UI in Swift for iOS with the backend in Java. Our app will allow 3-6 players on their own phones to play together. 
 
 ### Team Members
 * Ellie Van De Graaff
