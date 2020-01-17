@@ -2,7 +2,6 @@
 * Connor Christopherson
 * Emma Hunt
 * Rocky Evans
-* Fran
 * Jason Anderson
 * Chantel Prows
 * Zach Alger
