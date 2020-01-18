@@ -3,4 +3,5 @@ I want to create a virtual reality game that incentivizes working out by turning
 Team:
 Dallin Goodsell
 Austin Donnelly
-[Insert Name Here]
+Connor Elliott
+Thomas Galorath
