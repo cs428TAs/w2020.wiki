@@ -9,3 +9,5 @@ Sam Woodbury
 Robinson Paz
 Levi Del Rio
 Sarah Kunzler 
+
+Wiki: https://github.com/sbwoodberry/daisy_tinder/wiki
