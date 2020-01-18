@@ -1,1 +1,11 @@
-A dating app that completely removes the need to waste time swiping through thousands of profiles. Basic idea is that we would create 100 fake profiles with attributes and pictures and ask individuals to swipe through them like they would on any other dating app. We would then tune a deep learning model based off the way that they swiped to know their preferences. After they swiped through all of the profiles we could give them one match per day of profiles that they would have said yes to. I think it could be a really fun project that could actually have a lot of success if done right. 
+A dating app that completely removes the need to waste time swiping through thousands of profiles. Basic idea is that we would create 100 fake profiles with attributes and pictures and ask individuals to swipe through them like they would on any other dating app. We would then tune a deep learning model based on the way that they swiped to know their preferences. After they swiped through all of the profiles we could give them one match per day of profiles that they would have said yes to. I think it could be a really fun project that could actually have a lot of success if done right. 
+
+Group members - 
+Jason Messer
+Josh Hunt
+Hunter Casillas
+Sam Crowder
+Sam Woodbury
+Robinson Paz
+Levi Del Rio
+Sarah Kunzler 
