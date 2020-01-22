@@ -1,10 +1,14 @@
-## Team
-- Brennon Brimhall (lead architect)
-- Jordan Hildebrandt (project manager)
-- Thomas Patrick (lead UX)
-- James Ashdown (lead QA)
+## Roles
+- Brennon Brimhall (Chief Architect)
+- Jordan Hildebrandt (Project Manager)
+- Thomas Patrick (UX Lead)
+- James Ashdown (QA Lead)
 
 Subject to change.  Org chart and roles document to come.
+
+## Meeting Schedule (Tentative)
+Mon 4-5pm
+Wed 3-4pm
 
 ## Motivation
 Git [has certain inefficiencies](https://brennonbrimhall.github.io/2020/01/06/git-at-434gb/) that become performance bottlenecks at scale (large numbers of files and/or large numbers of file versions).  This project would be to implement a system with functionality similar to Git, but with the ability to scale to TB and beyond.
