@@ -1,10 +1,41 @@
 ## Roles
-- Brennon Brimhall (Chief Architect)
-- Jordan Hildebrandt (Project Manager)
-- Thomas Patrick (UX Lead)
-- James Ashdown (QA Lead)
+### Chief Architect (Brennon Brimhall):
+- Final decision authority over software architecture
+- Develop & maintain architectural diagrams
+- Final sign-off for all interface designs
+- Owner for backend code
 
-Subject to change.  Org chart and roles document to come.
+### Project Manager (Jordan Hildebrandt):
+- Produce weekly status reports
+- Facilitate communication among group members
+- Plan & manage meetings (agendas & minutes)
+
+### Documentation Lead (Jordan Hildebrandt):
+- Develop & maintain interface design documents (prior to coding)
+- Maintain wiki
+- Maintain code docs in sync with codebase
+- Enforce style guides & doc-comments with an iron fist
+
+### UX Lead (Thomas Patrick):
+- Command-line UI design decision-maker
+- Owner for frontend code
+
+### QA Lead (James Ashdown):
+- Write & manage test code
+- Owner for test cases
+- Owner for beta & production release branches (must sign-off on all tagged branches)
+
+### DevOps Rockstar (James Ashdown??)
+- Develop an automated test/deploy strategy
+- Put tools in place (such as GitLab, K8s, Docker, etc) to automate deployments
+
+## Unfilled responsibilities:
+- Pizza provider
+- Open Source Project Organizer
+- Money-giver (aka angel investor, aka "rich old man")
+- Pinterest Agitator (because why not?)
+
+Subject to change.  Org chart to come.
 
 ## Meeting Schedule (Tentative)
 Mon 4-5pm
