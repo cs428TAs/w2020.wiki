@@ -8,3 +8,6 @@ Peeps
 
 Org Chart:
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/Basic%20Org%20Chart.svg)
+
+Weekly Reports:
+Report 1: https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/CS428-weekly-status-report1.xlsx
