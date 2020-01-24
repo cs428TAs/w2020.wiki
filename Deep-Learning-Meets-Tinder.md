@@ -11,3 +11,6 @@ Levi Del Rio
 Sarah Kunzler 
 
 [Project Repository](https://github.com/sbwoodberry/daisy_tinder/wiki) 
+
+[ORG CHART](https://www.lucidchart.com/invitations/accept/bd805ab3-5c5a-4ba7-8c01-5987691246d6)
+
