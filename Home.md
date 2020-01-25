@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Personal Secretary Application]]                      | 8
 19  | [[Data visualizations]]                                 | 2
 20  | [[Re:study]]                                            | 4
-21  | [[Mafia: Evolved]]                                      | 2
+21  | [[Mafia: Evolved]]                                      | 7
 22  | [[Betrayal at the House on the Hill]]                   | 9
 ### Notes
 
