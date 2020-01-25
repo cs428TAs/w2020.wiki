@@ -17,4 +17,5 @@ Our project is to make an app version of this game. We are planning on creating 
 
 Status Report 1/25/2020:
 
-![Screen Shot 2020-01-25 at 4 33 23 PM](https://user-images.githubusercontent.com/32352497/73128690-7476ba80-3f90-11ea-9be6-72c2364e167a.png)
+![Screen Shot 2020-01-25 at 4 39 03 PM](https://user-images.githubusercontent.com/32352497/73128745-33cb7100-3f91-11ea-986c-fbf6ce667f38.png)
+
