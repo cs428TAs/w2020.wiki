@@ -1,6 +1,6 @@
+![](https://github.com/cs428TAs/w2020/blob/master/Mafia-Evolved-Organization-Chart.png?raw=true)
 
-
-The Mafia: Evolved App development team is composed of four sub-teams. The Management Team is made up of the Chief Architect and the Project Manager. They will be responsible for ensuring that that team is on track for its goals and vision. The Server/Client Team is made up of only the Server/Client Specialist. This individual will create the API for the server and handle any client/server interactions. They will work closely with the Backend and Frontend Team Leads to ensure proper interfacing. The Front End Team is made up of the Frontend Team Lead and the UI/UX Engineer. They will handle everything in the app, including the UI logic, page structure, and artwork. The Backend Team is made up of the Backend Team Lead and the Game Logic Specialist. They will handle database management, game logic, and implementing services. The 3 latter teams will communicate with the Management Team to report status and discuss architecture. The Backend Team will work with the Server/Client Team to ensure that services interface correctly with the server. The Frontend Team will work with the Server/Client Team to ensure the UI logic interfaces correctly with the Client.
+The Mafia: Evolved App development team is composed of four sub-teams. The Management Team is made up of the Chief Architect and the Project Manager. They will be responsible for ensuring that that team is on track for its goals and vision. The Server/Client Team is made up of only the Server/Client Specialist. This individual will create the API for the server and handle any client/server interactions. They will work closely with the Backend and Frontend Team Leads to ensure proper interfacing. The Front End Team is made up of the Frontend Team Lead and the UI/UX Engineer. They will handle everything in the app, including the UI logic, page structure, and artwork. The Backend Team is made up of the Backend Team Lead and the Game Logic Specialist. They will handle database management, game logic, and implementing services. The 3 latter teams will communicate with the Management Team to report status and discuss architecture. The Backend Team will work with the Server/Client Team to ensure that the services interface correctly with the server. The Frontend Team will work with the Server/Client Team to ensure the UI logic interfaces correctly with the Client.
 
 Jason Anderson: Project Manager
 * Responsible for scheduling, planning, and recording team meetings
@@ -11,7 +11,7 @@ Jason Anderson: Project Manager
 Rocky Evans: Chief Architect
 * Responsible for overall software design
 * Will make sure all teams are on the same page in terms of app functionality
-* Will help mainly with server and game logic code, but will be in communication with frontend team as needed
+* Will help mainly with server and game logic code but will be in communication with frontend team as needed
 * Gatekeeping: Game functionality
 
 Chantel Prows: Server/Client Specialist
