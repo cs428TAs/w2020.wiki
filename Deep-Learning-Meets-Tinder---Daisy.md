@@ -14,3 +14,4 @@ Sarah Kunzler
 
 [ORG CHART](https://www.lucidchart.com/invitations/accept/bd805ab3-5c5a-4ba7-8c01-5987691246d6)
 
+[PROGRESS REPORT WEEK 1] https://drive.google.com/file/d/1JKfi2Y0S1R_yRdKvWwkqwogVoxyeQzT9/view?usp=sharing
