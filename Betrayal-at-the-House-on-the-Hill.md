@@ -14,3 +14,7 @@ Our project is to make an app version of this game. We are planning on creating 
 * Colton Shuman
 
 ![Image from iOS](https://user-images.githubusercontent.com/32352497/72583063-19630a80-38a2-11ea-9ec6-016fb91782aa.jpg)
+
+Status Report 1/25/2020:
+
+![Screen Shot 2020-01-25 at 4 33 23 PM](https://user-images.githubusercontent.com/32352497/73128690-7476ba80-3f90-11ea-9be6-72c2364e167a.png)
