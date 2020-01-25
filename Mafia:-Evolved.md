@@ -1,3 +1,6 @@
+## Deliverables
+* Organization Chart and Role Requirements
+
 ## Group Members
 * Connor Christopherson
 * Emma Hunt
