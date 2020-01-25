@@ -22,7 +22,7 @@ Realistically, there is probably more here than we could complete in a semester,
 * **Carson Hinckley** - Frontend Developer
 
 ## Organization Chart
-![](http://bilbobagginsisaboss.xyz/428/CS428OrgChart.png)
+![](https://dev.blainejohnson.name/img/CS428OrgChart.png)
 
 ## Status Reports
 [Status Report 1](https://docs.google.com/spreadsheets/d/1GWiHyJd9N2KgNlR5KdokrcXd39wOCTkWP3WUUKVP4Jc/edit?usp=sharing)
