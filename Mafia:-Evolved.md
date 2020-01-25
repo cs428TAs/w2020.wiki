@@ -2,7 +2,11 @@
 * [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2020/wiki/Organization-Chart-and-Role-Requirements)
 
 
-## Team Projects
+## Weekly Status Reports
+* [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
+
+
+## Team Members
 Name | Email | Github                                                 
 -----------------------|---------------------------------------------------------|----------------------------
 Connor Christopherson   |                | connorchristopherson
