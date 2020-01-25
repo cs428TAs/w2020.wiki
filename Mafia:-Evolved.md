@@ -1,5 +1,5 @@
 ## Deliverables
-* Organization Chart and Role Requirements
+* [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2020/wiki/Organization-Chart-and-Role-Requirements)
 
 ## Group Members
 * Connor Christopherson
