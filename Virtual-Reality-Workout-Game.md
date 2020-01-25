@@ -7,3 +7,6 @@ Connor Elliott
 Thomas Galorath
 
 !http://johnconnorelliott.com/orgChart.png!
+
+Weekly Status Reports
+https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing
