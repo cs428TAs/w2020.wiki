@@ -1,14 +1,19 @@
 ## Deliverables
 * [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2020/wiki/Organization-Chart-and-Role-Requirements)
 
-## Group Members
-* Connor Christopherson
-* Emma Hunt
-* Rocky Evans
-* Jason Anderson
-* Chantel Prows
-* Zach Alger
-* Francois Mahieu
+
+## Team Projects
+Name | Email | Github                                                 
+-----------------------|---------------------------------------------------------|----------------------------
+Connor Christopherson   |                | connorchristopherson
+Emma Hunt   |          | emma-hunt
+Rocky Evans   |            | roscoeevans
+Jason Anderson   | JasonKurtAnderson@gmail.com             | JKurtAnderson
+Chantel Prows   |              | chantelprows
+Francois Mahieu   |                | 
+Zack Alger   |                | A7GER
+### Notes
+
 
 The game is similar to the well known game "Mafia". Some of you may know it as werewolf.
 
