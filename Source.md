@@ -10,10 +10,10 @@
 - Facilitate communication among group members
 - Plan & manage meetings (agendas & minutes)
 
-### Documentation Lead (Jordan Hildebrandt):
+### Technical Writer (Jordan Hildebrandt):
 - Develop & maintain interface design documents (prior to coding)
 - Maintain wiki
-- Maintain code docs in sync with codebase
+- Maintain project specifications & documentation in sync with codebase
 - Enforce style guides & doc-comments with an iron fist
 
 ### UX Lead (Thomas Patrick):
