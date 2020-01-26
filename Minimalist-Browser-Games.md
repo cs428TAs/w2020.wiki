@@ -13,5 +13,13 @@ Seth Hinton
 
 Status Updates
 ----------------
-#1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)
-#2 : February 1
+#1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)  
+#2 : February 1  
+#3 : February 8  
+#4 : February 15  
+#5 : February 22  
+#6 : February 29  
+#7 : March 7  
+#8 : March 15  
+#9 : April 4  
+#10 : April 11  
