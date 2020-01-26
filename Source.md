@@ -25,7 +25,7 @@
 - Owner for test cases
 - Owner for beta & production release branches (must sign-off on all tagged branches)
 
-### DevOps Rockstar (James Ashdown??)
+### DevOps Magician (James Ashdown)
 - Develop an automated test/deploy strategy
 - Put tools in place (such as GitLab, K8s, Docker, etc) to automate deployments
 
