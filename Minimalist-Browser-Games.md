@@ -10,3 +10,8 @@ Douglas Uriona
 Franchesca Uy  
 Kimberly Garrison  
 Seth Hinton  
+
+Status Updates
+----------------
+#1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)
+#2 : February 1
