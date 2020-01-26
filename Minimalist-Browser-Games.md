@@ -1,6 +1,6 @@
 A set of minimalist games playable in the browser similar to [A Dark Room](http://adarkroom.doublespeakgames.com/) or [Candy Box 2](https://candybox2.github.io/). Games have minimal graphics and require minimal action or attention from player, but are still engaging and fun.
 
-Team Members
+Team Members ([Org Chart](https://docs.google.com/presentation/d/1wZaw-SvhkGiqYy8vfWOfhvTRnSDvztn5T9ttn2P-fUg/edit#gid=0))
 --------------
 Nick Cummings  
 James Walker  
