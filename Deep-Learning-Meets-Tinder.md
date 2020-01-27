@@ -10,10 +10,16 @@ Robinson Paz
 Levi Del Rio
 Sarah Kunzler 
 
+## Progress Reports
+[Week 1](https://drive.google.com/file/d/1JKfi2Y0S1R_yRdKvWwkqwogVoxyeQzT9/view?usp=sharing)
+Week 2
+Week 3
+...
+
 [Frontend Repository](https://github.com/sbwoodberry/daisy_tinder/wiki) 
 
 [Backend Repository](https://github.com/samecrowder/daisy_tinder_backend)
 
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
-[Progress Report Week 1](https://drive.google.com/file/d/1JKfi2Y0S1R_yRdKvWwkqwogVoxyeQzT9/view?usp=sharing)
+
