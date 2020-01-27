@@ -11,13 +11,26 @@ Peeps
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/assests/Basic%20Org%20Chart.svg)
 
 ##### Role Descriptions
-Chief Architect  
+Project Manager/QA (Chase)  
+* Manage communication between Back End, Front End, and QA teams
+* Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
 
-Project Manager  
+Chief Architect (Michael)  
+* Final word on design decisions
+* Responsible for creating coherent design across all features
+* Communicates directly with each team and with the PM
 
-Frontend Designer  
+Frontend Designer (Michael, Chase)  
+* Responsible for the design and implementation of mobile application including View and Presenter classes
+* Coordinates with Back End about the availability of API's to populate data
 
-Backend Designer  
+Backend Designer (Aaron, Jeff)  
+* Responsible for the implementation of a neural network that identifies hot dogs and not dogs
+* Work together with Frontend people to accurately represent model data and create API's for the front end
+* Expected to either pair program or divide labor between themselves
+
+QA (Jeff)  
+* Responsible for Quality Assurance Testing when groups believe they have production ready code
 
 ### Weekly Reports:
 ##### Week 1
