@@ -16,31 +16,31 @@ Chief Architect (Dallin)
 * a
 
 Git Manager (Dallin)
-* 
+* a
 
 Project Manager (Austin)
-* 
+* a
 
 QA Manager (Austin)
-* 
+* a
 
 Asset Assistant (Austin)
-* 
+* a
 
 Research and Development (Thomas)
-* 
+* a
 
 Intern (Thomas)
-* 
+* a
 
 CEO (Thomas)
-* 
+* a
 
 UX Designer (Connor)
-* 
+* a
 
 Asset Manager (Connor)
-* 
+* a
 
 QA Assistant (Connor)
-* 
+* a
