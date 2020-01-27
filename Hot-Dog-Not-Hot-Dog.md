@@ -11,17 +11,13 @@ Peeps
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/assests/Basic%20Org%20Chart.svg)
 
 ##### Role Descriptions
-Chief Architect 
-*  
+Chief Architect  
 
 Project Manager  
-* 
 
 Frontend Designer  
-* 
 
 Backend Designer  
-* 
 
 ### Weekly Reports:
 ##### Week 1
