@@ -16,9 +16,8 @@ Jason Anderson   | JasonKurtAnderson@gmail.com             | JKurtAnderson
 Chantel Prows   |              | chantelprows
 Francois Mahieu   |                | franmah
 Zack Alger   |                | A7GER
-### Notes
 
-
+### Game
 The game is similar to the well known game "Mafia". Some of you may know it as werewolf.
 
 It can be played with any number of people larger than 2.
