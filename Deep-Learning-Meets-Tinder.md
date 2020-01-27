@@ -16,4 +16,6 @@ Sarah Kunzler
 
 [ORG CHART](https://www.lucidchart.com/invitations/accept/bd805ab3-5c5a-4ba7-8c01-5987691246d6)
 
+![Image from iOS](https://user-images.githubusercontent.com/32352497/72583063-19630a80-38a2-11ea-9ec6-016fb91782aa.jpg)
+
 [Progress Report Week 1](https://drive.google.com/file/d/1JKfi2Y0S1R_yRdKvWwkqwogVoxyeQzT9/view?usp=sharing)
