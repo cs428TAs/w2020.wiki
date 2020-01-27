@@ -10,3 +10,37 @@ http://johnconnorelliott.com/orgChart.png
 
 Weekly Status Reports
 https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing
+
+
+Chief Architect (Dallin)
+* 
+
+Git Manager (Dallin)
+* 
+
+Project Manager (Austin)
+* 
+
+QA Manager (Austin)
+* 
+
+Asset Assistant (Austin)
+* 
+
+Research and Development (Thomas)
+* 
+
+Intern (Thomas)
+* 
+
+CEO (Thomas)
+* 
+
+UX Designer (Connor)
+* 
+
+Asset Manager (Connor)
+* 
+
+QA Assistant (Connor)
+* 
