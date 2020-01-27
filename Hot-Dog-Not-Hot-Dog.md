@@ -10,7 +10,7 @@ Peeps
 
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/assests/Basic%20Org%20Chart.svg)
 
-##### Role Descriptions
+#### Role Descriptions
 Project Manager/QA (Chase)  
 * Manage communication between Back End, Front End, and QA teams
 * Responsible to work with the Chief Architect to prioritize features and keep the project on schedule
@@ -33,5 +33,5 @@ QA (Jeff)
 * Responsible for Quality Assurance Testing when groups believe they have production ready code
 
 ### Weekly Reports:
-##### Week 1
+#### Week 1
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
