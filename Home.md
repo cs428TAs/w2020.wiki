@@ -4,18 +4,9 @@ Welcome to the CS 428 Winter 2020 wiki!
 
 This wiki hosts your group projects. 
 
-# Proposed Projects
-## Instructions
+# Active Projects
 
-Create a new page by clicking on the New Page button up and to the right.
-Set the title of your new page to your project name, and entered on the main body more detail.
-Click the 'Save Page' button at the bottom of your new page.
-Come back to this page and click on the 'Edit Page' button up and to the right.
-Add a new line at the bottom of the numbered list with your idea.1
-Link the entry mentioned in step 4 to the page created in steps 1-2.2
-After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
-
-## Links to Proposed Projects
+[[Betrayal at House on the Hill]]
 
 
 *#* | Project                                                 | # of individuals on team
