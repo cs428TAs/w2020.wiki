@@ -16,6 +16,6 @@ Sarah Kunzler
 
 [ORG CHART](https://www.lucidchart.com/invitations/accept/bd805ab3-5c5a-4ba7-8c01-5987691246d6)
 
-
+![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
 [Progress Report Week 1](https://drive.google.com/file/d/1JKfi2Y0S1R_yRdKvWwkqwogVoxyeQzT9/view?usp=sharing)
