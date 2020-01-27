@@ -14,7 +14,7 @@ Emma Hunt   |          | emma-hunt
 Rocky Evans   |            | roscoeevans
 Jason Anderson   | JasonKurtAnderson@gmail.com             | JKurtAnderson
 Chantel Prows   |              | chantelprows
-Francois Mahieu   |                | 
+Francois Mahieu   |                | franmah
 Zack Alger   |                | A7GER
 ### Notes
 
