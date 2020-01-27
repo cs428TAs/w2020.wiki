@@ -27,6 +27,8 @@ Week 3
 
 ### Assignments
 
+[Roles Document](https://docs.google.com/document/d/1B8uAiJ2nZc0svnj4Qyy4BmMMznaniDVEZv2tU7YYsy4/edit#)
+
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
 
