@@ -6,8 +6,10 @@ This wiki hosts your group projects.
 
 # Active Projects
 
-[[Betrayal at the House on the Hill]]
-[[Board Game Tool App]]
+|Project                                                  | 
+|---------------------------------------------------------|
+|[[Betrayal at the House on the Hill]]                    |
+|[[Board Game Tool App]]                                  |
 [[Minimalist Browser Games]]
 [[College Course Planner]]
 [[Hot Dog Not Hot Dog]]
