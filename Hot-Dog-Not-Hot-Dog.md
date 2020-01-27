@@ -10,4 +10,4 @@ Org Chart:
 ![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/assests/Basic%20Org%20Chart.svg)
 
 Weekly Reports:
-[Report 1](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/CS428-weekly-status-report1.xlsx)
+![](https://github.com/nufsty2/HotDogOrNotDog/blob/aaronanthony8-patch-1/weekly-updates/Status%20Report%201.png)
