@@ -10,4 +10,4 @@ Peeps
 
 ### Weekly Reports:
 ##### Week 1
-![](https://github.com/nufsty2/HotDogOrNotDog/blob/aaronanthony8-patch-1/weekly-updates/Status%20Report%201.png)
+![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
