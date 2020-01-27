@@ -19,33 +19,7 @@ This wiki hosts your group projects.
 [[Deep Learning Meets Tinder]]
 [[Virtual Reality Workout Game]]
 
-*#* | Project                                                 | # of individuals on team
-----|---------------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes]] (game)               | 3
-2   | [[My cool project]]                                     | 33
-3   | [[Minimalist Browser Games]]                            | 13
-4   | [[Virtual Reality Workout Game]]                        | 13
-5   | [[Android Quote Board Widget]]                          | 8
-6   | [[Interactive Fiction Game]]                            | 7
-7   | [[Text-Based, Choice-Driven Android Game]]              | 10
-8   | [[Deep Learning Meets Tinder]]                          | 8
-9   | [[Hive]]                                                | 6
-10  | [[College Course Planner]]                              | 9
-11  | [[Board Game Tool App]]                                 | 10
-12  | [[Team Storytelling]]                                   | 4
-13  | [[Name Valet]]                                          | 8
-14  | [[Hot Dog Not Hot Dog]]                                 | 5
-15  | [[Federated YouTube]]                                   | 2
-16  | ~~[[Distributed Signal]]~~ (not selected)                         | 1
-17  | [[Source]] (formerly Source Code Management at Scale)                     | 1
-18  | [[Personal Secretary Application]]                      | 8
-19  | [[Data visualizations]]                                 | 2
-20  | [[Re:study]]                                            | 4
-21  | [[Mafia: Evolved]]                                      | 7
-22  | [[Betrayal at the House on the Hill]]                   | 9
-### Notes
 
-Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/somepage).
 
 # Deliverable Templates
 
