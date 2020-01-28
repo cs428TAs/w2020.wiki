@@ -1,11 +1,8 @@
-# Project Summary
-A VR game that helps users improve their core workout. Users perform 5 core workouts which will be used in later battle scenes to power up, attack, guard, etc. It will be built in Unity and utilize Steam VR. 
+# Project
+A VR game that helps users improve their core workout. Users perform 5 workouts which will later be used in battle sequences to power up, attack, guard, etc. It will be built in Unity and utilize Steam VR. 
 
 # Team
-* Dallin Goodsell
-* Austin Donnelly
-* Connor Elliott
-* Thomas Galorath
+Dallin Goodsell&emsp;&emsp;&emsp;&emsp;Austin Donnelly&emsp;&emsp;&emsp;&emsp;Connor Elliott&emsp;&emsp;&emsp;&emsp;Thomas Galorath
 
 # Status Reports
 [Week One](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
