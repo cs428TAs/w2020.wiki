@@ -1,51 +1,51 @@
 I want to create a virtual reality game that incentivizes working out by turning it into a game. 
 
-Team:
-Dallin Goodsell
-Austin Donnelly
-Connor Elliott
-Thomas Galorath
+# Team
+* Dallin Goodsell
+* Austin Donnelly
+* Connor Elliott
+* Thomas Galorath
 
-http://johnconnorelliott.com/orgChart.png
+# Status Reports
+[Week One](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
 
-Weekly Status Reports
-https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing
+![Org Chart](http://johnconnorelliott.com/orgChart.png)
 
-
-Chief Architect (Dallin)
+# Role Responsibilities
+### Chief Architect (Dallin)
 * Final word on technology and architecture decisions
 * Manages the codebase
 
-Git Manager (Dallin)
+### Git Manager (Dallin)
 * Approves all pull requests to the master branch
 
-Project Manager (Austin)
+### Project Manager (Austin)
 * Responsible for completing weekly status reports
 * Facilitates communication between team members
 
-QA Manager (Austin)
+### QA Manager (Austin)
 * Creates frequent unit tests
 
-Asset Assistant (Austin)
+### Asset Assistant (Austin)
 * Helps find publicly available assets 
 * Organizes project into manageable folders
 
-Research and Development (Thomas)
+### Research and Development (Thomas)
 * Researches best coding practices/technologies
 
-Intern (Thomas)
+### Intern (Thomas)
 * Learns how to program in Virtual Reality
 
-CEO (Thomas)
+### CEO (Thomas)
 * Manages the Agile Board
 
-UX Designer (Connor)
+### UX Designer (Connor)
 * Responsible for the general design and feel of the game 
 * Runs user studies 
 
-Asset Manager (Connor)
+### Asset Manager (Connor)
 * Finds and creates assets including models, textures, audio, etc.
 * Keeps track of licenses 
 
-QA Assistant (Connor)
+### QA Assistant (Connor)
 * Aids in creating and running tests
