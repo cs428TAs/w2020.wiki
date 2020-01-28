@@ -1,4 +1,5 @@
-I want to create a virtual reality game that incentivizes working out by turning it into a game. 
+# Project Summary
+A VR game that helps users improve their core workout. Users perform 5 core workouts which will be used in later battle scenes to power up, attack, guard, etc. It will be built in Unity and utilize Steam VR. 
 
 # Team
 * Dallin Goodsell
