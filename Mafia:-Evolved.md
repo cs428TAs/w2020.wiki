@@ -2,7 +2,6 @@
 * [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2020/wiki/Organization-Chart-and-Role-Requirements)
 * [Requirements](https://docs.google.com/document/d/1v0BYaeOZHyZywO3pJdqbarLdDKW6qn-ji6yHBi7Lu8E/edit?usp=sharing)
 
-
 ## Weekly Status Reports
 * [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
 
@@ -17,6 +16,12 @@ Jason Anderson   | JasonKurtAnderson@gmail.com             | JKurtAnderson
 Chantel Prows   |              | chantelprows
 Francois Mahieu   |                | franmah
 Zack Alger   |                | A7GER
+
+## Development Documents
+* [Client-Server Interactions](https://docs.google.com/document/d/1sqlMcXsFBosVanwnHAi51iyQncZGoOLFAEQyqBzjpFY/edit?usp=sharing)
+* [UML](https://www.lucidchart.com/invitations/accept/387ca72f-3406-4966-afce-1cf45bbd04eb)
+* [1/23/2020 Frontend Flowchart](https://drive.google.com/file/d/1n_dufal7w4yv2jSe3oud7VAna39dDFO8/view?usp=sharing)
+* [Meeting Agendas](https://docs.google.com/document/d/1vtWFcwE5ct1qcr7AAHsryCQZTXo32ykmTEp_gHsUWQk/edit?usp=sharing)
 
 ### Game
 We will create a mobile multi-player app called Mafia: Evolved. The game is similar to the well-known game "Mafia" or "Werewolf." It can be played with at least 3 people, but is best with 5 or more.
