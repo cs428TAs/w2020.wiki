@@ -13,36 +13,39 @@ https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=shari
 
 
 Chief Architect (Dallin)
-* Final word on design decisions
-* Responsible for creating coherent design across all features
-* Communicates directly with each team and with the PM
+* Final word on technology and architecture decisions
+* Manages the codebase
 
 Git Manager (Dallin)
-* a
+* Approves all pull requests to the master branch
 
 Project Manager (Austin)
-* a
+* Responsible for completing weekly status reports
+* Facilitates communication between team members
 
 QA Manager (Austin)
-* a
+* Creates frequent unit tests
 
 Asset Assistant (Austin)
-* a
+* Helps find publicly available assets 
+* Organizes project into manageable folders
 
 Research and Development (Thomas)
-* a
+* Researches best coding practices/technologies
 
 Intern (Thomas)
-* a
+* Learns how to program in Virtual Reality
 
 CEO (Thomas)
-* a
+* Manages the Agile Board
 
 UX Designer (Connor)
-* a
+* Responsible for the general design and feel of the game 
+* Runs user studies 
 
 Asset Manager (Connor)
-* a
+* Finds and creates assets including models, textures, audio, etc.
+* Keeps track of licenses 
 
 QA Assistant (Connor)
-* a
+* Aids in creating and running tests
