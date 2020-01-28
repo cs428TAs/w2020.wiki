@@ -19,21 +19,29 @@ Francois Mahieu   |                | franmah
 Zack Alger   |                | A7GER
 
 ### Game
-The game is similar to the well known game "Mafia". Some of you may know it as werewolf.
-
-It can be played with any number of people larger than 2.
+We will create a mobile multi-player app called Mafia: Evolved. The game is similar to the well-known game "Mafia" or "Werewolf." It can be played with at least 3 people, but is best with 5 or more.
 
 ## How it's played (oversimplified):
-We're basing the game loosely off of [One Night: Ultimate Werewolf](https://www.fgbradleys.com/rules/rules2/OneNightUltimateWerewolf-rules.pdf). Roles are passed out to each player in the game (Werewolves, troublemakers, seers, etc). There are always three leftover roles that are left in the middle (Ex: if you are playing with 5 people, there will be 8 active roles). This is normally when the players would close their eyes and a narrator would awaken one role at a time so that they can do their action. (EX: the troublemaker switches the cards of two players, the seer can look at one player's role, or two of the unused roles in the middle). After all the players have executed their role, then everyone "wakes up" and has 5 minutes to discuss who they think the werewolf(s) is. If a players role was switched during the night, that role is your new role, however no one is able to check to see if their role was switched after waking up. If a werewolf is voted out at the end of the round, the civs win. If a civ is voted out, then the wolves win.
+We're basing the game loosely off of [One Night: Ultimate Werewolf](https://www.fgbradleys.com/rules/rules2/OneNightUltimateWerewolf-rules.pdf), but we will reskin it to a Mafia theme to avoid copyright infringements. Roles are passed out to each player in the game (Mafia, Joker, Detective, etc). There are always three leftover roles that are left in the middle (Ex: if you are playing with 5 people, there will be 8 active roles). This is normally when the players would close their eyes and a narrator would awaken one role at a time so that they can do their action. (EX: the Joker switches the cards of two playerse). After all the players have executed their role, then everyone "wakes up" and has 5 minutes to discuss who they think the werewolf(s) is(are). If a player's role was switched during the night, that role is their new role, however, no one is able to check to see if their role was switched after waking up. If a Mafia member is voted out at the end of the round, the civilians win. If a civilian is voted out, then the Mafia win.
 
 ## Problems that an app would be able to fix for the game:
-**1. Faster and Easier.** Players would no longer have to close their eyes while a narrator tells them when to wake up and what to do. Everything would be handled by the app. All players have the game on their phone thus making the process faster and more discreet. (EX: There would be some visual representation of all the players on your phone screen. In order for the seer to reveal someones role, they would just tap that persons name, the app would show the role, and then automatically move on). Additionally the voting at the end of the round would be through the app as well, forcing you to vote at the end of 5 minutes thus making sure the rounds don't last too long.
+**1. Faster and Easier.** Players would no longer have to close their eyes while a narrator tells them when to wake up and what to do. Everything would be handled by the app. All players have the game on their phone thus making the process faster and more discreet. (EX: There would be some visual representation of all the players on your phone screen. In order for the seer to reveal someone's role, they would just tap that person's name, the app would show the role, and then automatically move on). Additionally, the voting at the end of the round would be through the app as well, forcing you to vote at the end of 5 minutes thus making sure the rounds don't last too long.
 
 **2. No cheating.** In the normal game, even if you aren't trying to cheat, it's really easy to hear someone shuffling cards around during the night. Through the app no one would have to shuffle things around physically, it would all be digital.
 
 **3. No setup.** Normally you would need papers with all the roles to hand out. You would make them, hand them out, and collect them in between each game. With an app it would be easier and faster to set up.
 
 One of the fun things about the game are the different roles. There are unlimited possibilities with how you can have fun with it, and players can customize the experience by choosing what roles they want to be active in their game.
+
+## Roles
+Role | Team | Possible Active | Descriptions                                                 
+-----------------------|---------------------------------------------------------|----------------------------|---------
+Mafia | Mafia | 2 | Each knows the other, or if only 1 player is Mafia they can see 1 card from the center
+Henchman | Mafia | 0-1 | Knows the Mafia members, but Mafia members don't know the Henchman
+Detective |  Civilians | 0-1 | Can view either 1 other player's card or 2 cards from the center
+Agent |  Civilians | 0,2 | Each knows the other
+Joker |  Civilians | 0-1 | Swaps two players' cards (not their own)
+Civilian |  Civilians | 1+ | They don't really do anything
 
 ## Architecture
 
@@ -45,7 +53,7 @@ One of the fun things about the game are the different roles. There are unlimite
 
 ## Minimum Viable Product
 
-A user should be able to create a game or join an existing game. The game will be playable with 5 simple roles. Similar to Jackbox games, users are expected to be in the same room together while playing, so there will be no chat or communication features in the game itself. On the app, in the game, users can see their role, see what other roles are in play, they may take role-actions during the night, and at the end of the day, users can vote using the app.
+A user should be able to create a game or join an existing game. The game will be playable with 5 simple roles. Similar to Jackbox games, users are expected to be in the same room together while playing, so there will be no chat or communication features in the game itself. On the app, in the game, users can see their role, see what other roles are in play, they may take role-actions during the night, and at the end of the day, users can vote using the app. For more information, see the [Requirements document.](https://docs.google.com/document/d/1v0BYaeOZHyZywO3pJdqbarLdDKW6qn-ji6yHBi7Lu8E/edit?usp=sharing)
 
 ## Stretch Features
 
