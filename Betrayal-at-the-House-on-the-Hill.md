@@ -16,51 +16,51 @@ Our project is to make an app version of this game. We are planning on creating 
 ![Image from iOS](https://user-images.githubusercontent.com/32352497/72583063-19630a80-38a2-11ea-9ec6-016fb91782aa.jpg)
 
 ### Roles:
-* Program Manager/UI Developer (Ellie):\n
-Manage communication between UI, Backend, and Game Logic
-Write and submit weekly status reports/team documentation
-Contribute to developing scenes for UI
+* Program Manager/UI Developer (Ellie):  
+Manage communication between UI, Backend, and Game Logic  
+Write and submit weekly status reports/team documentation  
+Contribute to developing scenes for UI  
 
-* Chief Architect/Backend Developer (Clinton):
-Ensure the teams all have a unified vision for the app
-Ensure technical communication between teams
-Contribute to developing server code for backend
+* Chief Architect/Backend Developer (Clinton):  
+Ensure the teams all have a unified vision for the app  
+Ensure technical communication between teams  
+Contribute to developing server code for backend  
 
-* UI Program Manager/UI Developer (Zack):
-Manage tasks and vision for the UI
-Distribute tasks to other members of UI
-Find and report on technologies to use in Swift
-Contribute to developing scenes and logic for UI
+* UI Program Manager/UI Developer (Zack):  
+Manage tasks and vision for the UI  
+Distribute tasks to other members of UI  
+Find and report on technologies to use in Swift  
+Contribute to developing scenes and logic for UI  
 
-* UI Quality Assurance Lead/UI Developer (Amanda):
-Thoroughly test UI
-Take lead on all UI-based code reviews
-Contribute to developing logic for UI
+* UI Quality Assurance Lead/UI Developer (Amanda):  
+Thoroughly test UI  
+Take lead on all UI-based code reviews  
+Contribute to developing logic for UI  
 
-* Game Logic Program Manager/Game Logic Developer (Tyra):
-Manage tasks and vision for Game Logic
-Distribute tasks to other members of Game Logic
-Contribute to developing logic and classes for Game Logic
+* Game Logic Program Manager/Game Logic Developer (Tyra):  
+Manage tasks and vision for Game Logic  
+Distribute tasks to other members of Game Logic  
+Contribute to developing logic and classes for Game Logic  
 
-* Game Logic Quality Assurance Lead/Game Logic Developer (Thomas):
-Thoroughly test Game Logic
-Take lead on all Game Logic-based code reviews
-Contribute to developing logic and classes for Game Logic
+* Game Logic Quality Assurance Lead/Game Logic Developer (Thomas):  
+Thoroughly test Game Logic  
+Take lead on all Game Logic-based code reviews  
+Contribute to developing logic and classes for Game Logic  
 
-* Integration Lead/Game Logic Developer (Dakota)
-Communicate with Chief Architect to determine what technical interface between teams needs to look like
-Test integration between teams' technologies
-Contribute to developing logic and classes for Game Logic
+* Integration Lead/Game Logic Developer (Dakota)  
+Communicate with Chief Architect to determine what technical interface between teams needs to look like  
+Test integration between teams' technologies  
+Contribute to developing logic and classes for Game Logic  
 
-* Backend Program Manager/Backend Developer (Michael):
-Manage tasks and vision for Backend
-Distribute tasks to other members of Backend
-Contribute to developing server/database code for backend
+* Backend Program Manager/Backend Developer (Michael):  
+Manage tasks and vision for Backend  
+Distribute tasks to other members of Backend  
+Contribute to developing server/database code for backend  
 
-* Backend Quality Assurance Lead/Backend Developer (Colton):
-Thoroughly test Backend
-Take lead on all Backend-based code reviews
-Contribute to developing server/database code for backend
+* Backend Quality Assurance Lead/Backend Developer (Colton):  
+Thoroughly test Backend  
+Take lead on all Backend-based code reviews  
+Contribute to developing server/database code for backend  
 
 Status Report 1/25/2020:
 
