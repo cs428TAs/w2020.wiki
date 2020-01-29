@@ -10,6 +10,9 @@ Dallin Goodsell&emsp;&emsp;&emsp;&emsp;Austin Donnelly&emsp;&emsp;&emsp;&emsp;Co
 # Org Chart
 ![Org Chart](http://johnconnorelliott.com/orgChart.png)
 
+# Requirements
+[Requirements](https://docs.google.com/document/d/1OL2_0zHM-emaoI_pibDywxZt5yUo9PWII5Tfx5ZBpAA/edit?usp=sharing)
+
 # Role Responsibilities
 ### Chief Architect (Dallin)
 * Final word on technology and architecture decisions
