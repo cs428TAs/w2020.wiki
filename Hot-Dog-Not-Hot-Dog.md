@@ -33,9 +33,9 @@ QA (Jeff)
 * Responsible for Quality Assurance Testing when groups believe they have production ready code
 
 ## System Requirements
-### First Demo: 3/9/2020
-* UI: Can take picture
-    * On-screen button to take photo
+
+[HOT DOG NOT DOG REQS](https://docs.google.com/document/d/1cgN5o4YOw9Ouu-HHAumhUix6pJc8ABeVGUK5FCtGfk0/edit?usp=sharing)
+
 
 ## Weekly Reports:
 ### Week 1
