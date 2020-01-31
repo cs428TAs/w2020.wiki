@@ -36,7 +36,7 @@ Week 3
 
 [Roles Document](https://docs.google.com/document/d/1B8uAiJ2nZc0svnj4Qyy4BmMMznaniDVEZv2tU7YYsy4/edit#)
 
-[Requirement Document](https://docs.google.com/document/d/11k91zd1mGEp-pQmtuR0wHN_P5dCYqVwSX0M87FqfC_0/edit?usp=sharing#)
+[Requirements Document](https://docs.google.com/document/d/11k91zd1mGEp-pQmtuR0wHN_P5dCYqVwSX0M87FqfC_0/edit?usp=sharing#)
 
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
