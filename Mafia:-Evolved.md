@@ -4,6 +4,7 @@
 
 ## Weekly Status Reports
 * [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
+* [2-1-2020](https://docs.google.com/spreadsheets/d/1SE8wUjZKZQXGXN5ynt7bJkSsojm9g_lLCZ-yydKHnrA/edit?usp=sharing)
 
 
 ## Team Members
