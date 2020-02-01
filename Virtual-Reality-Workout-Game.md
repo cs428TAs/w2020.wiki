@@ -5,7 +5,8 @@ A VR game that helps users improve their core workout. Users perform 5 workouts 
 Dallin Goodsell&emsp;&emsp;&emsp;&emsp;Austin Donnelly&emsp;&emsp;&emsp;&emsp;Connor Elliott&emsp;&emsp;&emsp;&emsp;Thomas Galorath
 
 # Status Reports
-[Week One](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
+[Week Two 1/26/20 - 2/1/20](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
+[Week One 1/19/20 - 1/25/20](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
 
 # Org Chart
 ![Org Chart](http://johnconnorelliott.com/orgChart.png)
