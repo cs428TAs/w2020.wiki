@@ -1,6 +1,5 @@
-# Deliverables
-## Project Requirements
-[Requirements Document](https://docs.google.com/document/d/1-5hYo0X3rBUyjK-If4UdjNtSVGy99n5mNa6-ogIugrc/edit?usp=sharing)
+## Deliverables
+[Project Requirements](https://docs.google.com/document/d/1-5hYo0X3rBUyjK-If4UdjNtSVGy99n5mNa6-ogIugrc/edit?usp=sharing)
 ## Progress Reports
 [Week 1 - January 25](https://drive.google.com/open?id=15If8bfDcBZt-XGWFlgpHCWFMCOu0-aZs)
 ## Roles & Organization
