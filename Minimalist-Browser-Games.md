@@ -11,7 +11,7 @@ Franchesca Uy
 Kimberly Garrison  
 Seth Hinton  
 
-[Requirements](https://docs.google.com/document/d/1L66sF8zz5ZuYCEyny0SK4L7Kb08vtbzRnnLYEvHa2jI/edit)
+[Requirements (link)](https://docs.google.com/document/d/1L66sF8zz5ZuYCEyny0SK4L7Kb08vtbzRnnLYEvHa2jI/edit)
 --------------
 
 Status Updates
