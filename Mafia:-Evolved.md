@@ -1,5 +1,5 @@
 ## Deliverables
-* [Organization Chart and Role Requirements](https://github.com/cs428TAs/w2020/wiki/Organization-Chart-and-Role-Requirements)
+* [Organization Chart and Role Requirements](https://docs.google.com/document/d/1fYFGjMVBfyrvMjvIRX-dVhBEnzZNHaBlfsnZaQUBSzk/edit?usp=sharing)
 * [Requirements](https://docs.google.com/document/d/1v0BYaeOZHyZywO3pJdqbarLdDKW6qn-ji6yHBi7Lu8E/edit?usp=sharing)
 
 ## Weekly Status Reports
