@@ -28,7 +28,7 @@ Week 3
 
 ### Repositories
 
-[Frontend Repository](https://github.com/sbwoodberry/daisy_tinder/wiki) 
+[Frontend Repository](https://github.com/huntercasillas/Daisy) 
 
 [Backend Repository](https://github.com/samecrowder/daisy_tinder_backend)
 
