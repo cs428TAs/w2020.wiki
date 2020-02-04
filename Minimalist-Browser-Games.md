@@ -14,6 +14,9 @@ Seth Hinton
 [Requirements](https://docs.google.com/document/d/1L66sF8zz5ZuYCEyny0SK4L7Kb08vtbzRnnLYEvHa2jI/edit)
 ---------------
 
+[PERT Charts](https://docs.google.com/presentation/d/118IRVL0IP3gzacUIBWTcyCrCDR5GcFHpnkrBPVBl-Ms/edit)
+---------------
+
 [Gantt Charts](https://docs.google.com/spreadsheets/d/1gFkZw0MzCJNRzo_WwtEcwtV77z8fnelssz8zs2MiSXI/edit)
 ---------------
 
