@@ -12,7 +12,10 @@ Kimberly Garrison
 Seth Hinton  
 
 [Requirements (link)](https://docs.google.com/document/d/1L66sF8zz5ZuYCEyny0SK4L7Kb08vtbzRnnLYEvHa2jI/edit)
---------------
+---------------
+
+[Gantt Charts](https://docs.google.com/spreadsheets/d/1gFkZw0MzCJNRzo_WwtEcwtV77z8fnelssz8zs2MiSXI/edit)
+---------------
 
 Status Updates
 ----------------
