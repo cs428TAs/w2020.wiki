@@ -38,8 +38,8 @@ QA (Jeff)
 
 ## PERT & GANT
 [GANT](https://docs.google.com/spreadsheets/d/1P96eZZsut54uOSb-q4yQcNUrrvinuMNlydRkeaVuYFU/edit?usp=sharing)
+[PERT](https://docs.google.com/document/d/1Rdp9Is73z0qZ3ILPb2FnGIb4NGlj7Gy9nVL1gwvDLrU/edit?usp=sharing)
 
 ## Weekly Reports:
-### Week 1
-![](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
-![](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)
+[Week 1](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
+[Week 2](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)
