@@ -37,6 +37,7 @@ QA (Jeff)
 [HOT DOG NOT DOG REQS](https://docs.google.com/document/d/1cgN5o4YOw9Ouu-HHAumhUix6pJc8ABeVGUK5FCtGfk0/edit?usp=sharing)
 
 ## PERT & Gantt
+* [PERT](https://docs.google.com/document/d/1Rdp9Is73z0qZ3ILPb2FnGIb4NGlj7Gy9nVL1gwvDLrU/edit?usp=sharing)
 * [Gantt](https://docs.google.com/spreadsheets/d/1P96eZZsut54uOSb-q4yQcNUrrvinuMNlydRkeaVuYFU/edit?usp=sharing)
 
 ## Weekly Reports:
