@@ -24,7 +24,7 @@ Status Updates
 ----------------
 #1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)  
 #2 : [February 1](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=1797792892)  
-#3 : February 8  
+#3 : [February 8](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=1548576344)  
 #4 : February 15  
 #5 : February 22  
 #6 : February 29  
