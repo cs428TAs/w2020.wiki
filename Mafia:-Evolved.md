@@ -2,6 +2,7 @@
 * [Organization Chart and Role Requirements](https://docs.google.com/document/d/1fYFGjMVBfyrvMjvIRX-dVhBEnzZNHaBlfsnZaQUBSzk/edit?usp=sharing)
 * [Requirements](https://docs.google.com/document/d/1v0BYaeOZHyZywO3pJdqbarLdDKW6qn-ji6yHBi7Lu8E/edit?usp=sharing)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1c_XQtkV71slguKbzrnyf5rYWhW2amSWTcBUhOMaGPlg/edit?usp=sharing)
+* [Pert Chart](https://www.lucidchart.com/invitations/accept/838d7863-cb64-46d3-8baa-83414650904d)
 
 ## Weekly Status Reports
 * [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
