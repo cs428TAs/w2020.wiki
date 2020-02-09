@@ -42,4 +42,5 @@ QA (Jeff)
 
 ## Weekly Reports:
 * [Week 1](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
-* [Week 2](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)[Status Report 3](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/Screen%20Shot%202020-02-08%20at%206.20.36%20PM.png)
+* [Week 2](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)
+* [Week 3](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/Screen%20Shot%202020-02-08%20at%206.20.36%20PM.png)
