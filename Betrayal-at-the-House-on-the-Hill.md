@@ -5,6 +5,12 @@ Our project is to make an app version of this game. We are planning on creating 
 Requirements Document:
 https://docs.google.com/document/d/1Jq3AyPUdyWTyNnkltT7PxLrxMM5A_jMunbZn-318s_E/edit?usp=sharing
 
+PERT Chart:
+https://www.lucidchart.com/documents/edit/9e8c03d3-ce6f-4031-8f18-95d8f348b829/0_0?shared=true
+
+Gantt Chart:
+https://www.lucidchart.com/documents/edit/f29455be-62c8-4dc8-9325-00183b49d7ca/uDe-dIt-NWfS?shared=true
+
 ### Team Members
 * Ellie Van De Graaff
 * Zack Moss
@@ -72,4 +78,8 @@ Status Report 1/25/2020:
 Status Report 2/1/2020:
 
 ![Screen Shot 2020-02-01 at 1 16 26 PM](https://user-images.githubusercontent.com/32352497/73598394-0a609700-44f5-11ea-94fb-be23467799e9.png)
+
+Status Report 2/8/2020:
+
+![Screen Shot 2020-02-08 at 10 34 37 PM](https://user-images.githubusercontent.com/32352497/74096972-59916380-4ac3-11ea-9751-c5b5e8b7fab7.png)
 
