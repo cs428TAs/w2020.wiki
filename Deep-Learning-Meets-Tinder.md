@@ -40,4 +40,4 @@ Sarah Kunzler
 
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
-
+[PERT Chart](https://www.lucidchart.com/invitations/accept/87bb6d57-b6d4-4a93-9aaa-d823029faed4)
