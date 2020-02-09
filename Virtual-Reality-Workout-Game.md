@@ -10,6 +10,8 @@ Note: To see past reports, simply click on the tabs on the bottom for the desire
 
 # [PERT Chart](https://www.lucidchart.com/documents/view/fb1d763a-cffe-4f09-a61e-c9e0817a9163/0_0)
 
+# [Gantt Chart](https://www.lucidchart.com/documents/view/a8cd6111-a2b5-423f-9026-81f1ca4afa0e/NUDq6GBwIiKa)
+
 # Org Chart
 ![Org Chart](http://johnconnorelliott.com/orgChart.png)
 
