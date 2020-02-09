@@ -40,7 +40,7 @@ Sarah Kunzler
 
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
 
-[Org Chart](https://www.lucidchart.com/invitations/accept/87bb6d57-b6d4-4a93-9aaa-d823029faed4)
+[Org Chart](https://www.lucidchart.com/invitations/accept/bd805ab3-5c5a-4ba7-8c01-5987691246d6)
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/148grN6lQVEtlo5yXhEo5aui0UT2SwE8BXOZU_EURF1Q/edit?usp=sharing)
 
