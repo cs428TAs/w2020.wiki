@@ -22,7 +22,7 @@ Sarah Kunzler
 
 [Week 2](https://drive.google.com/file/d/1qNTdpovLJa_unD8fsvdMT-o1cHAmvTmh/view?usp=sharing)
 
-Week 3
+[Week 3](https://drive.google.com/file/d/135YllTucVDCrUpBlsF8RHTXWZGDjW_P5/view?usp=sharing)
 
 ...
 
