@@ -39,5 +39,7 @@ Sarah Kunzler
 [Requirements Document](https://docs.google.com/document/d/11k91zd1mGEp-pQmtuR0wHN_P5dCYqVwSX0M87FqfC_0/edit?usp=sharing#)
 
 ![](https://github.com/sbwoodberry/daisy_tinder/blob/master/images/Screen%20Shot%202020-01-27%20at%201.08.45%20PM.png)
+[Org Chart]
 
+[Gant Chart](https://docs.google.com/spreadsheets/d/148grN6lQVEtlo5yXhEo5aui0UT2SwE8BXOZU_EURF1Q/edit?usp=sharing)
 [PERT Chart](https://www.lucidchart.com/invitations/accept/87bb6d57-b6d4-4a93-9aaa-d823029faed4)
