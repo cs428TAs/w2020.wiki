@@ -17,7 +17,11 @@
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1JUAPJLqJZ97zNgHpoaodcGGOjsBzfR-lwWQGoisXriE/edit?usp=sharing)
 * [PERT Chart](https://www.lucidchart.com/invitations/accept/5be34604-d4be-4b71-b635-fff3bee6192f)
 
+## Architecture and Design
+* [Architecture Document]()
+
 ## Status Reports
 * [Status Report 1](https://docs.google.com/spreadsheets/d/1GWiHyJd9N2KgNlR5KdokrcXd39wOCTkWP3WUUKVP4Jc/edit?usp=sharing)
 * [Status Report 2](https://docs.google.com/spreadsheets/d/1JldBwabST2gTmDmf-wOEQOrvKOlUM8aZ5cZHlv_KT3Y/edit?usp=sharing)
 * [Status Report 3](https://docs.google.com/spreadsheets/d/14MxFDguZbGvtwvfjPCovhw8Y4cj0WQkLi8ptamgczpc/edit?usp=sharing)
+* [Status Report 4](https://docs.google.com/spreadsheets/d/1GWFynUL3xe-4BZaEnkAuyxEP4bUFWkRpyiLSH-qph4A/edit?usp=sharing)
