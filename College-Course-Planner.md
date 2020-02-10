@@ -1,5 +1,5 @@
 ## Project Requirements
-[Course Planner Requirements](https://docs.google.com/document/d/17d5HgRDP0NT0W-S88aELW0n5tZkeQXIkh445BpJoupE/edit?usp=sharing)
+* [Course Planner Requirements](https://docs.google.com/document/d/17d5HgRDP0NT0W-S88aELW0n5tZkeQXIkh445BpJoupE/edit?usp=sharing)
 
 ## Team Members
 * **Jacob Cho** - Project Manager/Quality Assurance
