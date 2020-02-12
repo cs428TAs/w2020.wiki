@@ -40,6 +40,9 @@ QA (Jeff)
 * [PERT](https://docs.google.com/document/d/1Rdp9Is73z0qZ3ILPb2FnGIb4NGlj7Gy9nVL1gwvDLrU/edit?usp=sharing)
 * [Gantt](https://docs.google.com/spreadsheets/d/1P96eZZsut54uOSb-q4yQcNUrrvinuMNlydRkeaVuYFU/edit?usp=sharing)
 
+## Architecture and Design
+* [UML Diagram](https://www.lucidchart.com/invitations/accept/5068a356-a908-4d02-bb30-bb6fea071775)
+
 ## Weekly Reports:
 * [Week 1](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
 * [Week 2](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)
