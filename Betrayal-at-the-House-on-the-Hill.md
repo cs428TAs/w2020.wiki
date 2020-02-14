@@ -11,6 +11,9 @@ https://www.lucidchart.com/documents/edit/9e8c03d3-ce6f-4031-8f18-95d8f348b829/0
 Gantt Chart:
 https://www.lucidchart.com/documents/edit/f29455be-62c8-4dc8-9325-00183b49d7ca/uDe-dIt-NWfS?shared=true
 
+Architecture and Design Document:
+https://docs.google.com/document/d/11XUO0YXpQihn_xs3SvP-e1kwvDso_4z9Cxs5zMs08qo/edit#
+
 ### Team Members
 * Ellie Van De Graaff
 * Zack Moss
