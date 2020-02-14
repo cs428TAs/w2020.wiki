@@ -18,7 +18,7 @@
 * [PERT Chart](https://www.lucidchart.com/invitations/accept/5be34604-d4be-4b71-b635-fff3bee6192f)
 
 ## Architecture and Design
-* [Architecture Document]()
+* [Architecture Document](https://docs.google.com/document/d/1noo212d4dgqQ6T9TRIv8qECXa_WQ9qZLY_KZ8jJkti4/edit?usp=sharing)
 
 ## Status Reports
 * [Status Report 1](https://docs.google.com/spreadsheets/d/1GWiHyJd9N2KgNlR5KdokrcXd39wOCTkWP3WUUKVP4Jc/edit?usp=sharing)
