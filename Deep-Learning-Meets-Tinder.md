@@ -45,3 +45,5 @@ Sarah Kunzler
 [Gantt Chart](https://docs.google.com/spreadsheets/d/148grN6lQVEtlo5yXhEo5aui0UT2SwE8BXOZU_EURF1Q/edit?usp=sharing)
 
 [PERT Chart](https://www.lucidchart.com/invitations/accept/87bb6d57-b6d4-4a93-9aaa-d823029faed4)
+
+[Architecture & Design](https://docs.google.com/document/d/1qmJvGqt5Kw52lCNRbma-GAXRfBz_5C-73JLzmoJQb3c/edit?usp=sharing)
