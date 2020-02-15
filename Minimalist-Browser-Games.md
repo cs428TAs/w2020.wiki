@@ -20,6 +20,9 @@ Seth Hinton
 [Gantt Charts](https://docs.google.com/spreadsheets/d/1gFkZw0MzCJNRzo_WwtEcwtV77z8fnelssz8zs2MiSXI/edit)
 ---------------
 
+[Design Docs]()
+---------------
+
 Status Updates
 ----------------
 #1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)  
