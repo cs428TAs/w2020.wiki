@@ -3,11 +3,13 @@
 * [Requirements](https://docs.google.com/document/d/1v0BYaeOZHyZywO3pJdqbarLdDKW6qn-ji6yHBi7Lu8E/edit?usp=sharing)
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1c_XQtkV71slguKbzrnyf5rYWhW2amSWTcBUhOMaGPlg/edit?usp=sharing)
 * [Pert Chart](https://drive.google.com/file/d/13-HKexx0Xirka73wAP3Mzk4A4g8eWYND/view?usp=sharing)
+* [Architecture & Design](https://docs.google.com/document/d/1H4ua1_gkT4P6KGHf485rOCWkAYRel2ZC-NrYVfmtqIE/edit?usp=sharing)
 
 ## Weekly Status Reports
 * [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
 * [2-1-2020](https://docs.google.com/spreadsheets/d/1SE8wUjZKZQXGXN5ynt7bJkSsojm9g_lLCZ-yydKHnrA/edit?usp=sharing)
 * [2-8-2020](https://docs.google.com/spreadsheets/d/1eq4wn6yqN13rR3lHdapXx3luGWyXCGiGTW9oi5Vf92M/edit?usp=sharing)
+* [2-15-2020](https://docs.google.com/spreadsheets/d/1eHrKRJzvtKnUBZAzTNYS1CgeadYk5Zibhn2pdr16tPA/edit?usp=sharing)
 
 
 ## Team Members
