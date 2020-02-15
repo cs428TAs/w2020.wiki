@@ -12,6 +12,8 @@ Note: To see past reports, simply click on the tabs on the bottom for the desire
 
 # [Gantt Chart](https://www.lucidchart.com/documents/view/a8cd6111-a2b5-423f-9026-81f1ca4afa0e/NUDq6GBwIiKa)
 
+# [Architecture and Design](https://docs.google.com/document/d/1wE5Xn0HoXbBQq5vkqbL7wNM0jxrmRKASWlpyd7-my6E/edit?usp=sharing)
+
 # Org Chart
 ![Org Chart](http://johnconnorelliott.com/orgChart.png)
 
