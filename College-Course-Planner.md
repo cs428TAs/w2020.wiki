@@ -20,6 +20,9 @@
 ## Architecture and Design
 * [Architecture Document](https://docs.google.com/document/d/1noo212d4dgqQ6T9TRIv8qECXa_WQ9qZLY_KZ8jJkti4/edit?usp=sharing)
 
+## Testing Documentation
+* [Test Plan](https://docs.google.com/document/d/12OkrNJehLeKxc4COqk3-hGrAjEhugk976QejfFhKCC4/edit?usp=sharing)
+
 ## Status Reports
 * [Status Report 1](https://docs.google.com/spreadsheets/d/1GWiHyJd9N2KgNlR5KdokrcXd39wOCTkWP3WUUKVP4Jc/edit?usp=sharing)
 * [Status Report 2](https://docs.google.com/spreadsheets/d/1JldBwabST2gTmDmf-wOEQOrvKOlUM8aZ5cZHlv_KT3Y/edit?usp=sharing)
