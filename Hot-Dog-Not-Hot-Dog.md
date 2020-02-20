@@ -41,6 +41,7 @@ QA (Jeff)
 * [Gantt](https://docs.google.com/spreadsheets/d/1P96eZZsut54uOSb-q4yQcNUrrvinuMNlydRkeaVuYFU/edit?usp=sharing)
 
 ## Architecture and Design
+* [Architecture and Design Document](https://docs.google.com/document/d/1wFgkXqUgEWbQiXd0S1YcDFh1QcxTtAEAaz6QNvIYoy0/edit?usp=sharing)
 * [UML Diagram](https://www.lucidchart.com/invitations/accept/5068a356-a908-4d02-bb30-bb6fea071775)
 
 ## Weekly Reports:
