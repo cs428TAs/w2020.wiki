@@ -44,6 +44,9 @@ QA (Jeff)
 * [Architecture and Design Document](https://docs.google.com/document/d/1wFgkXqUgEWbQiXd0S1YcDFh1QcxTtAEAaz6QNvIYoy0/edit?usp=sharing)
 * [UML Diagram](https://www.lucidchart.com/invitations/accept/5068a356-a908-4d02-bb30-bb6fea071775)
 
+## Test Plan
+* [Test Plan](https://docs.google.com/document/d/1HZqByUN5vKz1GSeqBQovmhuFdhVhr76tFSB8Ucm8q6U/edit?usp=sharing)
+
 ## Weekly Reports:
 * [Week 1](https://github.com/nufsty2/HotDogOrNotDog/blob/master/weekly-updates/Status%20Report%201.png)
 * [Week 2](https://github.com/nufsty2/HotDogOrNotDog/blob/assets/weekly-updates/statusreport2.png)
