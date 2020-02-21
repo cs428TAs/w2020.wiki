@@ -14,6 +14,9 @@ https://www.lucidchart.com/documents/edit/f29455be-62c8-4dc8-9325-00183b49d7ca/u
 Architecture and Design Document:
 https://docs.google.com/document/d/11XUO0YXpQihn_xs3SvP-e1kwvDso_4z9Cxs5zMs08qo/edit#
 
+Test Plan:
+https://docs.google.com/document/d/1E4ybXVyGaBHifVdGPj5Sb5JPAXRoNzzBIK2VFTs3MWY/edit#heading=h.mpj55rsbehwg
+
 ### Team Members
 * Ellie Van De Graaff
 * Zack Moss
