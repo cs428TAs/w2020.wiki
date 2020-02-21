@@ -23,8 +23,11 @@ Seth Hinton
 [Design Docs](https://docs.google.com/document/d/1h4dUFCfSpEHm3vOB236vfxJal3HzB8oUxG3ZnF6NSsg/edit)
 ---------------
 
+[Test Plan & Spec](https://docs.google.com/document/d/1N6CiXbozpzkIrgHG62xxRVUnt4rKBR-TLWoGjQSQi5M/edit)
+---------------
+
 Status Updates
-----------------
+---------------
 #1 : [January 25](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=0)  
 #2 : [February 1](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=1797792892)  
 #3 : [February 8](https://docs.google.com/spreadsheets/d/13t7fK5pmZhcqjtiVRzkoB_GrZVaWEbcE9rEwuNIxclI/edit#gid=1548576344)  
