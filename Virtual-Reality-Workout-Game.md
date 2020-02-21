@@ -14,6 +14,8 @@ Note: To see past reports, simply click on the tabs on the bottom for the desire
 
 # [Architecture and Design](https://docs.google.com/document/d/1wE5Xn0HoXbBQq5vkqbL7wNM0jxrmRKASWlpyd7-my6E/edit?usp=sharing)
 
+# [Testing SQA Plan](https://docs.google.com/document/d/1ByD2UCWzttCDu41XjxAyDDkex1eKFZ7svM7R4q4Ay9s/edit?usp=sharing)
+
 # Org Chart
 ![Org Chart](http://johnconnorelliott.com/orgChart.png)
 
