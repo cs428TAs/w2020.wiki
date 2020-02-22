@@ -4,6 +4,7 @@
 * [Gantt Chart](https://docs.google.com/spreadsheets/d/1c_XQtkV71slguKbzrnyf5rYWhW2amSWTcBUhOMaGPlg/edit?usp=sharing)
 * [Pert Chart](https://drive.google.com/file/d/13-HKexx0Xirka73wAP3Mzk4A4g8eWYND/view?usp=sharing)
 * [Architecture & Design](https://docs.google.com/document/d/1H4ua1_gkT4P6KGHf485rOCWkAYRel2ZC-NrYVfmtqIE/edit?usp=sharing)
+* Test Plan (https://docs.google.com/document/d/1lZvhb8q8xXpRaA2urdVw9J1ckrg2mAoD1WQyC_EZ7wg/edit?usp=sharing)
 
 ## Weekly Status Reports
 * [1-25-2020](https://docs.google.com/spreadsheets/d/1AFia2iAX09HGT9G0eTkAUpM78vEjfR9vG4lgmPfLW58/edit?usp=sharing)
