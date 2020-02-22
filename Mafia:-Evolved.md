@@ -10,6 +10,7 @@
 * [2-1-2020](https://docs.google.com/spreadsheets/d/1SE8wUjZKZQXGXN5ynt7bJkSsojm9g_lLCZ-yydKHnrA/edit?usp=sharing)
 * [2-8-2020](https://docs.google.com/spreadsheets/d/1eq4wn6yqN13rR3lHdapXx3luGWyXCGiGTW9oi5Vf92M/edit?usp=sharing)
 * [2-15-2020](https://docs.google.com/spreadsheets/d/1eHrKRJzvtKnUBZAzTNYS1CgeadYk5Zibhn2pdr16tPA/edit?usp=sharing)
+* [2-22-2020](https://docs.google.com/spreadsheets/d/1oMTB3h0gRJmr0o5DPAflHowuhGd6mQeXpP6NyMTJUxQ/edit?usp=sharing)
 
 
 ## Team Members
