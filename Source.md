@@ -3,6 +3,7 @@
 [PERT Chart](https://docs.google.com/drawings/d/1FBppMuDNcezePY9Apypo6xYjZjl_EAgsu5Rs99UNpc8/edit?usp=sharing)  
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1ImeDKyDyplo4D-eAzuAzI3bSC7qGbYoVRTEqgFU6hEI/edit?usp=sharing)  
 [Design Doc](https://docs.google.com/document/d/1BpdIOGZa2ll5mYv7udHNqdJyxiglirTTRtTfXHjzomA/edit?usp=sharing)  
+[Test Plan](https://docs.google.com/document/d/13mEE9xhWU8RNAcwvu6dVOncXtnc75vap-mN_1vclyzw/edit?usp=sharing)  
 ## Progress Reports
 [January 25](https://drive.google.com/open?id=15If8bfDcBZt-XGWFlgpHCWFMCOu0-aZs)  
 [February 1](https://docs.google.com/spreadsheets/d/1Un6DJVpmGz0CEIFEF1mgSbX28Ux1LeniXeXQDPPZ_QY/edit?usp=sharing)  
