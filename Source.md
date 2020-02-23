@@ -14,7 +14,7 @@
 - Final decision authority over software architecture
 - Develop & maintain architectural diagrams
 - Final sign-off for all interface designs
-- Owner for backend code
+- Owner for server / backend code
 
 ### Project Manager (Jordan Hildebrandt):
 - Produce weekly status reports
@@ -29,14 +29,14 @@
 
 ### UX Lead (Thomas Patrick):
 - Command-line UI design decision-maker
-- Owner for frontend code
+- Owner for client / frontend code
 
-### QA Lead (James Ashdown):
-- Write & manage test code
+### QA Lead (Jordan Hildebrandt):
+- Design, build & manage SQA processes
 - Owner for test cases
 - Owner for beta & production release branches (must sign-off on all tagged branches)
 
-### DevOps Magician (James Ashdown)
+### DevOps Magician (Jordan Hildebrandt)
 - Develop an automated test/deploy strategy
 - Put tools in place (such as GitLab, K8s, Docker, etc) to automate deployments
 
