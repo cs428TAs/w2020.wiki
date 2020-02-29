@@ -97,3 +97,7 @@ Status Report 2/22/2020:
 
 ![Screen Shot 2020-02-22 at 5 25 35 PM](https://user-images.githubusercontent.com/32352497/75101340-68364b00-5598-11ea-9c80-f104b237dab7.png)
 
+Status Report 2/29/2020:
+
+![Screen Shot 2020-02-29 at 12 35 48 PM](https://user-images.githubusercontent.com/32352497/75613922-22293c00-5af0-11ea-859f-6034d57b5f01.png)
+
