@@ -28,6 +28,8 @@ Sarah Kunzler
 
 [Week 5](https://drive.google.com/file/d/1OQOVsm_rBk5wr4tg-f45anPRD18xPmGk/view?usp=sharing)
 
+[Week 6](https://drive.google.com/file/d/1Fh6wh3IL1LIe8Xn49Gn2gGsErPlik4Ef/view?usp=sharing)
+
 ...
 
 ### Repositories
