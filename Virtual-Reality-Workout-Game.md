@@ -5,7 +5,7 @@ A VR game that helps users improve their core workout. Users perform 5 workouts 
 Dallin Goodsell&emsp;&emsp;&emsp;&emsp;Austin Donnelly&emsp;&emsp;&emsp;&emsp;Connor Elliott&emsp;&emsp;&emsp;&emsp;Thomas Galorath
 
 # Status Reports
-[Week Six 2/23/20 - 2/29/20](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
+[Week Seven 3/1/20 to 3/7/20](https://drive.google.com/file/d/1-CQvPQlUyLcBV5iQ4A7k2A9BXvH2meC2/view?usp=sharing)
 Note: To see past reports, simply click on the tabs on the bottom for the desired dates.
 
 # [PERT Chart](https://www.lucidchart.com/documents/view/fb1d763a-cffe-4f09-a61e-c9e0817a9163/0_0)
